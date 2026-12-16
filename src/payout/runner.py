@@ -1,2 +1,2 @@
 def resume():
-    return None
+    return "pending"
